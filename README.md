@@ -561,7 +561,7 @@ See [MedAgentBench/](MedAgentBench/) for full results, per-task breakdowns, and 
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE).
+The original application code and documentation by Alfaxad Eyembe are licensed under [MIT + No Claude (MITNC-1.0)](LICENSE). Third-party materials are governed by their respective license terms.
 
 ## Disclaimer
 
